@@ -5,13 +5,15 @@
 We answer the suggestion after Question 7.9 of Ciolan, García-Sánchez, Herrera-Poyatos and Moree (arXiv:2101.08826v1, Section 7.1, p. 24) negatively by constructing noncyclotomic numerical semigroups with infinitely many zero cyclotomic exponents. For each integer k ≥ 2 coprime to 3, the numerical semigroup ⟨3,4k,5k⟩ is noncyclotomic and its zero exponents have density exactly 1 − 1/k. The construction uses a Hilbert series identity of Ciolan, García-Sánchez and Moree. We prove that the zero indices of the cyclotomic exponents of every integer polynomial with constant term one are eventually periodic. The proof groups the terms in Möbius inversion before applying Evertse’s estimates for linear recurrences.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25582369](https://doi.org/10.5281/zenodo.25582369)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25582368](https://doi.org/10.5281/zenodo.25582368)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [ciolan-2021-cyclotomic-exponents-infinite-zeros](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ciolan-2021-cyclotomic-exponents-infinite-zeros?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ciolan-2021-cyclotomic-exponents-infinite-zeros?version=2
+Haobo Ma, Wenlin Zhang (2026). Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree. Mathesis, version 2. https://doi.org/10.5281/zenodo.25582369
 
 ## Statement progress
 
