@@ -1,0 +1,369 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Cyclotomic exponents and numerical semigroups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small and ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer the suggestion after Question~7.9 of Ciolan,
+García-Sánchez, Herrera-Poyatos and Moree (arXiv:2101.08826v1,
+Section~7.1, p.~24) negatively by constructing noncyclotomic numerical
+semigroups with infinitely many zero cyclotomic exponents.
+For each integer \(k\ge2\) coprime to \(3\), the numerical semigroup
+\(\langle3,4k,5k\rangle\) is noncyclotomic and its zero exponents have
+density exactly \(1-1/k\). The construction uses a Hilbert series
+identity of Ciolan, García-Sánchez and Moree.
+We prove that the zero indices of the cyclotomic exponents of every
+integer polynomial with constant term one are eventually periodic.
+The proof groups the terms in Möbius inversion before applying
+Evertse's estimates for linear recurrences.
+\end{abstract}
+
+\section{How many zeros suffice?}
+For a numerical semigroup \(S\), a cofinite additive submonoid of
+\(\mathbb N=\{0,1,\ldots\}\), define its polynomial and cyclotomic
+exponents by the formal identity \cite[pp.~1--2, (1)--(2)]{question}
+\[
+ P_S(x)=(1-x)\sum_{s\in S}x^s=\prod_{n\ge1}(1-x^n)^{e_n(S)}.
+\]
+Cofiniteness makes \(P_S\) a polynomial. Its factorization into cyclotomic
+polynomials is equivalent to finite support of the exponents
+\cite[pp.~9--10, Lemma~12]{cgm}. Ciolan, García-Sánchez, Herrera-Poyatos
+and Moree propose a weakening after Question~7.9
+\cite[Section~7.1, p.~24]{question}.
+\begin{quote}
+``A possible way to weaken the condition would be, for instance, to
+require that the exponent sequence has infinitely many zeros.''
+\end{quote}
+For \(S=\langle3,8,10\rangle\), the set of nonnegative
+integer combinations of \(3,8,10\), the exponents at all odd indices from five on
+vanish, yet \(P_S\) has a root outside the unit circle.
+
+Density one for the zeros forces
+cyclotomicity by a result of Babenko and Bogaty\u{\i}
+\cite[Section~2(e), Corollary~2.9]{bb}. We determine which residue
+classes account for the zeros, up to finitely many exceptions. This
+gives a rational density and shows that every threshold below one
+fails even for three generators.
+
+\section{How cancellation affects the zero set}
+
+For a polynomial \(f\in\mathbb Z[x]\) with \(f(0)=1\), write
+\(f(x)=\prod_{n\ge1}(1-x^n)^{e_n(f)}\) as a formal power series.
+If one root has strictly smaller modulus than all others, Ciolan, García-Sánchez,
+Herrera-Poyatos and Moree \cite[p.~11, Corollary~3.8]{question} estimate
+\(e_n(f)\) by the contribution from that root. For the cubic \(1-x+x^3\)
+two roots attain the minimum modulus. More generally, several contributions can
+cancel on a whole progression. The following theorem locates the progressions
+on which cancellation persists through Möbius inversion.
+
+\begin{theorem}\label{thm:main}
+Let \(f\in\mathbb Z[x]\) have constant term \(1\), and define integers
+\(e_n\) by \(f(x)=\prod_{n\ge1}(1-x^n)^{e_n}\) in \(\mathbb Z[[x]]\).
+Let \(L\) be the number of roots of unity in the splitting field of \(f\)
+over \(\mathbb Q\), taking the field to be \(\mathbb Q\) for \(f=1\).
+Put \(M=L\prod_{p\mid L}p\), where the product is over distinct primes.
+For each divisor \(g\) of \(M\), along the positive integers \(n\)
+with \(\gcd(n,M)=g\), either \(e_n=0\) eventually or
+\(\lim_{n\to\infty}|e_n|^{1/n}>1\).
+In particular, the set \(\{n\ge1:e_n=0\}\) is eventually periodic
+with period \(M\) and has rational natural density.
+\end{theorem}
+
+Evertse attributes the growth estimate to van der Poorten \cite{vdp} in \cite[p.~229, (i)]{ev}. We derive the precise form
+we need from Evertse
+\cite[pp.~228--230, Theorem~2 and Corollary~3]{ev}.
+
+\begin{lemma}\label{lem:growth}
+Let \(c_i,b_i\) for \(1\le i\le r\), \(r\ge1\), be nonzero algebraic
+integers. If \(b_i/b_j\) is never a root of unity for \(i\ne j\), then
+\[
+ \lim_{t\to\infty}\left|\sum_{i=1}^r c_i b_i^t\right|^{1/t}
+ =\max_{1\le i\le r}|b_i|.
+\]
+\end{lemma}
+
+\begin{proof}
+The triangle inequality gives the upper bound. The limit is immediate for \(r=1\). For \(r\ge2\) work in a number field \(K\) containing the data.
+Each subsum of at least two terms is a nondegenerate linear recurrence
+with precisely the indicated characteristic roots, by Vandermonde
+independence. Evertse's Corollary~3 makes each such subsum nonzero
+for all sufficiently large \(t\), since the largest prime ideal norm
+\(P_K\) there tends to infinity and \(P_K(0)=0\). Thus eventually no nonempty subsum vanishes.
+
+Choose a finite set of places containing the infinite places and all
+prime divisors of the \(c_i,b_i\). Apply Evertse's Theorem~2, (14), to
+\(x_i=c_i b_i^t\) with this set and the singleton consisting of our
+archimedean place as the distinguished subset. For each \(i\) the
+product of normalized absolute values over the chosen places is one by
+the product formula. The maximum modulus of all conjugates of the
+\(x_i\) is at most \(A^{t+1}\) for some fixed \(A>1\). Hence for
+each \(\varepsilon>0\),
+\[
+ \left|\sum_i x_i\right|^w
+ \ge C_{\varepsilon}(\max_i |x_i|)^w A^{-\varepsilon(t+1)},
+\]
+where \(C_{\varepsilon}>0\) and \(w=1\) or \(2\) according as our place
+is real or complex. Taking \(wt\)-th roots and letting
+\(\varepsilon\) decrease to zero gives the lower bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Remove all cyclotomic factors, normalizing each to constant term one.
+This changes only finitely many exponents by the factorization of
+\(1-x^m\) over the divisors of \(m\). Retain the original splitting
+field \(K\) and modulus \(M\). If the remaining polynomial is constant,
+the result follows. Otherwise write it as \(\prod_i(1-\alpha_i x)\)
+with repetitions. The \(\alpha_i\) are nonzero algebraic integers
+(the reciprocal polynomial is monic), none a root of unity.
+
+Write \(s(m)=\sum_i\alpha_i^m\), and use \(e_n\) for the remaining
+polynomial's exponents. Moree's inversion formula
+\cite[Lemma~1]{moree}, as restated in
+\cite[p.~10, Lemma~3.5, (16)]{question}, gives
+\[
+ n e_n=\sum_{d\mid n}\mu(d)s(n/d).
+\]
+Indeed, the coefficient of \(x^n\) in the negative logarithmic derivative
+multiplied by \(x\) is both \(s(n)\) and \(\sum_{j\mid n}j e_j\).
+Here \(\mu\) is the Möbius function. Put \(D=\prod_{p\mid L}p\).
+Splitting each squarefree divisor into its part supported on \(D\) and
+its part coprime to \(D\) gives
+\begin{equation}\label{eq:split}
+ B(m)=\sum_{d\mid\gcd(m,D)}\mu(d)s(m/d),\qquad
+ n e_n=\sum_{\substack{h\mid n\\(h,D)=1}}\mu(h)B(n/h).
+\end{equation}
+
+\emph{Grouping equal powers.}
+For \(1\le a\le M\) and \(t\ge0\) write
+\begin{equation}\label{eq:group}
+ B(a+Mt)=\sum_b C_a(b)b^t,\qquad
+ C_a(b)=\sum_{\substack{d\mid\gcd(a,D)\\i:\,\alpha_i^{M/d}=b}}
+                 \mu(d)\alpha_i^{a/d}.
+\end{equation}
+Here \(b\) runs over the distinct values of \(\alpha_i^{M/d}\)
+with \(d\mid\gcd(a,D)\). Each is the \(L\)-th power of an element of \(K\).
+If the ratio of two bases is a root of unity, the ratio of their
+\(L\)-th roots in \(K\) is also a root of unity, so its \(L\)-th power is one.
+Thus distinct bases satisfy Lemma~\ref{lem:growth}.
+
+\emph{Changing the residue.}
+The set of bases with \(C_a(b)\ne0\) depends only on \(g=\gcd(a,M)\).
+Indeed, another representative \(a'\) with the same gcd satisfies
+\(a'=ua+vM\) for an integer \(u\) coprime to \(M\) and an integer \(v\).
+To choose \(u\), solve \(u(a/g)\equiv a'/g\pmod{M/g}\) and impose
+\(u\equiv1\) modulo the primes of \(M\) absent from \(M/g\).
+The sums for \(a\) and \(a'\) have the same index sets since \(\gcd(a,D)=\gcd(a',D)\). For a fixed base \(b\), all
+terms \(y=\alpha_i^{a/d}\) have \(y^M=b^a\). Divide them by one
+such \(y_0\). The ratios are \(M\)-th roots of unity, and the new
+terms are \(b^v y^u\). After dividing by \(b^v y_0^u\), the new sum
+is the image of the old normalized sum under the cyclotomic automorphism
+of \(\mathbb Q(\exp(2\pi i/M))\) raising these ratios to the \(u\)-th power. This preserves vanishing.
+
+\emph{The remaining divisors.}
+Every \(h\) in \eqref{eq:split} is coprime to \(M\), so
+\(\gcd(n/h,M)=\gcd(n,M)\). Fix a gcd class. If no base has a nonzero coefficient,
+every summand vanishes. Otherwise put
+\(R=\max_{C_a(b)\ne0}|b|^{1/M}\).
+The set of bases with nonzero coefficients is closed under conjugation over \(\mathbb Q\), since
+automorphisms of \(K\) permute the \(\alpha_i\) with multiplicity
+and send \(C_a(b)\) to the corresponding coefficient of the conjugate
+base. Since no base is a root of unity, Kronecker's theorem
+\cite[p.~1, Lemma~1]{cgm} gives \(R>1\).
+Lemma~\ref{lem:growth} yields \(|B(n)|^{1/n}\to R\) on each of the
+finitely many residues in this gcd class. Also \eqref{eq:group} gives
+\(|B(m)|\le C R^m\) throughout the class for some constant \(C\).
+The terms with \(h>1\) therefore contribute at most \(CnR^{n/2}\)
+in absolute value. This is \(o(|B(n)|)\), so
+\(|e_n|^{1/n}\to R\). The zero set consequently agrees up to finitely
+many indices with a union of classes modulo \(M\), proving the density claim.
+\end{proof}
+
+\section{The density threshold}
+
+\begin{corollary}\label{cor:density}
+Let \(S\) be a cofinite additive submonoid of \(\mathbb N=\{0,1,\ldots\}\).
+Write \(P_S(x)=(1-x)\sum_{s\in S}x^s=\prod_{n\ge1}(1-x^n)^{e_n}\)
+as a formal series. The proportion of indices \(1\le n\le N\) with
+\(e_n=0\) has a rational limit as \(N\to\infty\). This limit is one
+if and only if \(P_S\) is a product of cyclotomic polynomials.
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{thm:main} a single class of exponential growth would
+give the support positive density. Thus density one for the zeros is
+equivalent to finite support, which characterizes cyclotomicity
+\cite[pp.~9--10, Lemma~12]{cgm}.
+\end{proof}
+
+To see how the density-one implication follows from earlier work, write \(P_S=\prod_i(1-u_i x)\)
+with repetitions. The integer power sums \(I_n=\sum_i u_i^n\) have
+zeta function \(\exp(\sum_{n\ge1}I_n x^n/n)=1/P_S(x)\).
+By Babenko and Bogaty\u{\i} \cite[(2.1) and Theorem~2.1]{bb}, these are
+Lefschetz numbers of iterates of a map of a finite polyhedron, with
+algebraic multiplicities \(A_n=e_n(S)\).
+If \(P_S\) is noncyclotomic, Kronecker's theorem gives
+\(\max_i|u_i|>1\). This is the reduced spectral radius since equal
+bases have positive multiplicities. Thus \cite[Corollary~2.9]{bb}
+gives positive lower density of the support, as in the count before
+\cite[(4.3)]{bb}.
+
+To see how closely a noncyclotomic semigroup can approach this threshold,
+put \(T=\langle3,4,5\rangle=\{0\}\cup\{m\in\mathbb N:m\ge3\}\).
+The generators \(3,4,5\) represent all residues modulo \(3\). For \(k\ge2\) relatively prime to \(3\), take
+\(S_k=3\mathbb N+kT=\langle3,4k,5k\rangle\).
+
+\newpage
+\begin{proposition}\label{prop:family}
+Let \(k\ge2\) be an integer coprime to \(3\), and let
+\(S_k=\{3a+4kb+5kc:a,b,c\in\mathbb Z_{\ge0}\}\).
+Then \(S_k\) is a numerical semigroup and its polynomial
+\(P_{S_k}(x)=(1-x)\sum_{s\in S_k}x^s\) has a root of modulus greater
+than one. In the formal product
+\(P_{S_k}(x)=\prod_{n\ge1}(1-x^n)^{e_n}\) one has \(e_n=0\)
+whenever \(k\nmid n\) and \(n\notin\{1,3\}\).
+For all sufficiently large \(n\), \(e_n=0\) if and only if \(k\nmid n\).
+The natural density of the zeros is \(1-1/k\).
+\end{proposition}
+
+\begin{proof}
+The residue decomposition used by Ojeda and Rosales
+\cite[p.~14, proof of Theorem~4.14]{or} gives
+\(S_k=\bigsqcup_{r=0}^{k-1}(3r+kT)\).
+Indeed, write \(a=kq+r\) and use \(3\in T\).
+The residues \(3r\bmod k\) are distinct. If \(n\ge5k-2\), choose
+\(r\) with \(k\mid n-3r\). Then \(n-3r\ge2k+1\), so
+\((n-3r)/k\ge3\), proving cofiniteness.
+
+Since \(P_T(y)=1-y+y^3\), summation gives the Hilbert series identity
+of Ciolan, García-Sánchez and Moree
+\cite[p.~13, proof of Corollary~4(c)]{cgm} for generators
+\((4k,5k,3)\), in the form
+\begin{equation}\label{eq:product}
+ P_{S_k}(x)=(1-x)\sum_{r=0}^{k-1}x^{3r}\frac{P_T(x^k)}{1-x^k}
+ =\frac{(1-x)(1-x^{3k})}{(1-x^3)(1-x^k)}(1-x^k+x^{3k}).
+\end{equation}
+The values of \(P_T\) at \(-2,-1\) are \(-5,1\). Any complex \(k\)-th
+root of a zero between them has modulus greater than one and is a zero
+of \(P_{S_k}\), since the denominator in \eqref{eq:product} is nonzero there.
+
+Substituting \(x^k\) in the formal product of \(P_T\) shows that
+\(e_n=0\) off the multiples of \(k\), except for \(e_1=1\) and
+\(e_3=-1\). At a multiple \(km\) we obtain
+\[
+ e_{km}=e_m(P_T)-\mathbf1_{m=1}+\mathbf1_{m=3},
+\]
+where \(\mathbf1\) denotes the indicator. It remains to show that
+\(e_m(P_T)\) is eventually nonzero.
+
+The reciprocal polynomial \(z^3-z^2+1\) is irreducible by the rational
+root test. It has a real root in \((-1,0)\) and a nonreal conjugate pair,
+since both critical values are positive. The pair have common modulus
+\(R>1\) by the product of the roots. Their ratio cannot be a root of
+unity. Indeed, an automorphism of the splitting field sending one member
+to the real root sends the other to a nonreal root, so the image of the
+ratio has modulus different from one. Every other ratio of distinct roots has modulus different from one.
+Thus the sum \(s(m)\) of the \(m\)-th powers of the three roots
+satisfies \(|s(m)|^{1/m}\to R\) by Lemma~\ref{lem:growth}.
+In Moree's inversion formula the proper divisors contribute at most
+\(3mR^{m/2}\) to \(m e_m(P_T)\). Consequently
+\(|e_m(P_T)|^{1/m}\to R\), proving the assertion. Counting multiples
+of \(k\) gives the stated density.
+\end{proof}
+
+For \(k=2\), the only odd indices with nonzero exponents are \(1,3\),
+and only finitely many even indices have zero exponents. More generally,
+taking \(k=3j+1\) for positive integers \(j\) gives zero densities
+arbitrarily close to one. Thus every fixed density threshold below one
+fails.
+
+\clearpage
+\section{Verification}
+\raggedright
+\textit{Formal proof.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean}{\texttt{CiolanInfiniteZeros.lean}},
+\texttt{mem\_S\_of\_large} gives the bound \(5k-2\) and
+\texttt{polynomial\_identity} gives \eqref{eq:product} after clearing
+denominators. The declaration \texttt{exponentS\_spec}
+identifies the formal product at the cutoff \(6k\).
+The exponent identity is \texttt{exponent\_formula},
+and vanishing outside the multiples of \(k\) and indices \(1,3\) follows from \texttt{exponent\_zero\_of\_not\_dvd}.
+The proof of \texttt{noncyclotomic} exhibits the exterior root.
+The declaration \href{https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean#L468-L488}{\texttt{result}}
+refutes the implication at \(k=2\). Its sequence satisfies
+\(c(j-1)=-e_j(S_2)\) for \(j\ge1\), preserving the zero set.
+
+\smallskip
+\noindent\textit{Written proofs.}
+Theorem~\ref{thm:main}, Lemma~\ref{lem:growth},
+Corollary~\ref{cor:density} and the eventual nonvanishing and exact
+density in Proposition~\ref{prop:family} have written proofs.
+
+\smallskip
+\noindent\textit{Finite computation.}
+The accompanying \texttt{check.py} independently computes the exponents
+from semigroup membership and compares them with the cubic formula through
+index \(2048\) for \(2\le k\le40\) coprime to \(3\).
+For the base cubic the zero indices in this range are
+\(2,6,7,11,12,15,16,20,29\).
+
+\begin{thebibliography}{9}
+
+\raggedright
+\bibitem{bb} I.~K. Babenko and S.~A. Bogaty\u{\i},
+\emph{The behavior of the index of periodic points under iterations of a mapping},
+Math. USSR-Izv. \textbf{38} (1992), 1--26. Russian original, 1991.
+\href{https://doi.org/10.1070/IM1992v038n01ABEH002185}{doi:10.1070/IM1992v038n01ABEH002185}.
+\href{https://www.mathnet.ru/eng/im1020}{English text}.
+
+\bibitem{cgm} E.-A. Ciolan, P.~A. García-Sánchez and P. Moree,
+\emph{Cyclotomic Numerical Semigroups}, SIAM J. Discrete Math. \textbf{30}
+(2016), 650--668. \href{https://doi.org/10.1137/140989479}{doi:10.1137/140989479}.
+Numbering from \href{https://arxiv.org/pdf/1409.5614v3}{arXiv:1409.5614v3}.
+
+\bibitem{question} A. Ciolan, P.~A. García-Sánchez, A. Herrera-Poyatos and P. Moree,
+\emph{Cyclotomic exponent sequences of numerical semigroups}, Discrete Math.
+\textbf{345} (2022), 112820.
+\href{https://doi.org/10.1016/j.disc.2022.112820}{doi:10.1016/j.disc.2022.112820}.
+Quotation and numbering from
+\href{https://arxiv.org/pdf/2101.08826v1#page=24}{arXiv:2101.08826v1}.
+
+\bibitem{ev} J.-H. Evertse,
+\emph{On sums of S-units and linear recurrences},
+Compositio Math. \textbf{53} (1984), 225--244.
+\href{https://www.numdam.org/item/CM_1984__53_2_225_0/}{Numdam}.
+
+\bibitem{moree} P. Moree, \emph{Approximation of singular series and automata},
+Manuscripta Math. \textbf{101} (2000), 385--399.
+\href{https://doi.org/10.1007/s002290050222}{doi:10.1007/s002290050222}.
+
+\bibitem{or} I. Ojeda and J.~C. Rosales, \emph{On Numerical Semigroups with
+Fixed Quotient} (2026). \href{https://arxiv.org/pdf/2605.14775v1}{arXiv:2605.14775v1}.
+
+\bibitem{vdp} A.~J. van der Poorten, \emph{Some problems of recurrent interest},
+Macquarie Mathematical Reports 81-0037 (1981), cited in
+\cite[pp.~229, 243, reference 13]{ev}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

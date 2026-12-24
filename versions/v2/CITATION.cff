@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-23"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/ciolan-2021-cyclotomic-exponents-infinite-zeros?version=2"
+license: "CC-BY-4.0"

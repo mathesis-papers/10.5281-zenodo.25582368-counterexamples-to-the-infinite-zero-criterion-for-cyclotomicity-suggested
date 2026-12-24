@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 85470,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "c54be21d7ebb5c14310bb112c20021f099d4b7dd22d3a694f8b7dda292f5c58c",
+      "sha256": "c54be21d7ebb5c14310bb112c20021f099d4b7dd22d3a694f8b7dda292f5c58c"
+    },
+    "source": {
+      "bytes": 9261,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "34bdc3429f4e8beaea2c410cda9c83110669e22481669b7f2e1f3b9017a6450c",
+      "sha256": "34bdc3429f4e8beaea2c410cda9c83110669e22481669b7f2e1f3b9017a6450c"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the suggestion after Question 7.9 of Ciolan, García-Sánchez, Herrera-Poyatos and Moree (arXiv:2101.08826v1, Section 7.1, p. 24) negatively by constructing noncyclotomic numerical semigroups with infinitely many zero cyclotomic exponents. For each integer k ≥ 2 coprime to 3, the numerical semigroup ⟨3,4k,5k⟩ is noncyclotomic and its zero exponents have density exactly 1 − 1/k. The construction uses a Hilbert series identity of Ciolan, García-Sánchez and Moree. We prove that the zero indices of the cyclotomic exponents of every integer polynomial with constant term one are eventually periodic. The proof groups the terms in Möbius inversion before applying Evertse’s estimates for linear recurrences.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "01851c4782d86d570386db76e7bc4bd5db7d4e39",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 85470,
+      "sha256": "c54be21d7ebb5c14310bb112c20021f099d4b7dd22d3a694f8b7dda292f5c58c",
+      "url": "/api/v1/collected-papers/ciolan-2021-cyclotomic-exponents-infinite-zeros/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T21:55:19.178470657Z",
+    "record": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
+    "repository_name": "10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested",
+    "source": {
+      "bytes": 9261,
+      "sha256": "34bdc3429f4e8beaea2c410cda9c83110669e22481669b7f2e1f3b9017a6450c",
+      "url": "/api/v1/collected-papers/ciolan-2021-cyclotomic-exponents-infinite-zeros/files/source?version=2"
+    },
+    "title": "Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T21:55:19.178470657Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "ciolan-2021-cyclotomic-exponents-infinite-zeros"
+  }
+}

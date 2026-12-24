@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "01851c4782d86d570386db76e7bc4bd5db7d4e39",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+      },
+      "lineage": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
+      "scope": "in_scope",
+      "statement": "Let \\(f\\in\\mathbb Z[x]\\) have constant term \\(1\\), and define integers\n\\(e_n\\) by \\(f(x)=\\prod_{n\\ge1}(1-x^n)^{e_n}\\) in \\(\\mathbb Z[[x]]\\).\nLet \\(L\\) be the number of roots of unity in the splitting field of \\(f\\)\nover \\(\\mathbb Q\\), taking the field to be \\(\\mathbb Q\\) for \\(f=1\\).\nPut \\(M=L\\prod_{p\\mid L}p\\), where the product is over distinct primes.\nFor each divisor \\(g\\) of \\(M\\), along the positive integers \\(n\\)\nwith \\(\\gcd(n,M)=g\\), either \\(e_n=0\\) eventually or\n\\(\\lim_{n\\to\\infty}|e_n|^{1/n}>1\\).\nIn particular, the set \\(\\{n\\ge1:e_n=0\\}\\) is eventually periodic\nwith period \\(M\\) and has rational natural density.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree",
+      "toolchain": null,
+      "version": 2,
+      "work": "ciolan-2021-cyclotomic-exponents-infinite-zeros"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "01851c4782d86d570386db76e7bc4bd5db7d4e39",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+      },
+      "lineage": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
+      "scope": "in_scope",
+      "statement": "Let \\(c_i,b_i\\) for \\(1\\le i\\le r\\), \\(r\\ge1\\), be nonzero algebraic\nintegers. If \\(b_i/b_j\\) is never a root of unity for \\(i\\ne j\\), then\n\\[\n \\lim_{t\\to\\infty}\\left|\\sum_{i=1}^r c_i b_i^t\\right|^{1/t}\n =\\max_{1\\le i\\le r}|b_i|.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree",
+      "toolchain": null,
+      "version": 2,
+      "work": "ciolan-2021-cyclotomic-exponents-infinite-zeros"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "01851c4782d86d570386db76e7bc4bd5db7d4e39",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+      },
+      "lineage": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
+      "scope": "in_scope",
+      "statement": "Let \\(S\\) be a cofinite additive submonoid of \\(\\mathbb N=\\{0,1,\\ldots\\}\\).\nWrite \\(P_S(x)=(1-x)\\sum_{s\\in S}x^s=\\prod_{n\\ge1}(1-x^n)^{e_n}\\)\nas a formal series. The proportion of indices \\(1\\le n\\le N\\) with\n\\(e_n=0\\) has a rational limit as \\(N\\to\\infty\\). This limit is one\nif and only if \\(P_S\\) is a product of cyclotomic polynomials.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree",
+      "toolchain": null,
+      "version": 2,
+      "work": "ciolan-2021-cyclotomic-exponents-infinite-zeros"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:2:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "01851c4782d86d570386db76e7bc4bd5db7d4e39",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/01851c4782d86d570386db76e7bc4bd5db7d4e39/D5/S3/Arith/NumericalSemigroups/CiolanInfiniteZeros.lean"
+      },
+      "lineage": "collected:ciolan-2021-cyclotomic-exponents-infinite-zeros:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
+      "scope": "in_scope",
+      "statement": "Let \\(k\\ge2\\) be an integer coprime to \\(3\\), and let\n\\(S_k=\\{3a+4kb+5kc:a,b,c\\in\\mathbb Z_{\\ge0}\\}\\).\nThen \\(S_k\\) is a numerical semigroup and its polynomial\n\\(P_{S_k}(x)=(1-x)\\sum_{s\\in S_k}x^s\\) has a root of modulus greater\nthan one. In the formal product\n\\(P_{S_k}(x)=\\prod_{n\\ge1}(1-x^n)^{e_n}\\) one has \\(e_n=0\\)\nwhenever \\(k\\nmid n\\) and \\(n\\notin\\{1,3\\}\\).\nFor all sufficiently large \\(n\\), \\(e_n=0\\) if and only if \\(k\\nmid n\\).\nThe natural density of the zeros is \\(1-1/k\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the infinite-zero criterion for cyclotomicity suggested by Ciolan, García-Sánchez, Herrera-Poyatos and Moree",
+      "toolchain": null,
+      "version": 2,
+      "work": "ciolan-2021-cyclotomic-exponents-infinite-zeros"
+    }
+  ]
+}
